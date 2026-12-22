@@ -649,6 +649,6 @@ export const deliveriesTableData = {
 
 export const closingData = {
   eyebrow: "10 · Encerramento & Mensagem de Visão",
-  headline: "Há 12 anos a Green Açaí serve felicidade à beira do Igapó.",
+  headline: "Em 2026 validamos a força do tráfego. Em 2027, iremos escalar essa demanda para se tornarem vendas.",
   subheadline: "Em 2027, vamos levar essa dose direto ao cardápio de cada casa a 5 km dela."
 };
