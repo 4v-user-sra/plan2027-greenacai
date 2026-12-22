@@ -1,9 +1,9 @@
 import { premisesAndRisksData } from '../data';
 import { FadeIn } from './FadeIn';
-import { ShieldAlert, AlertTriangle } from 'lucide-react';
+import { ShieldAlert } from 'lucide-react';
 
 export function PremisesRisksSection() {
-  const { clientSide, agencySide, risksTitle, risks } = premisesAndRisksData;
+  const { clientSide, agencySide } = premisesAndRisksData;
 
   return (
     <section
@@ -20,7 +20,7 @@ export function PremisesRisksSection() {
           </p>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
           <FadeIn
             delay={0.06}
             className="bg-brand-black/92 border border-brand-gold/30 rounded-[14px] p-7 md:p-8"
@@ -63,23 +63,6 @@ export function PremisesRisksSection() {
             </ul>
           </FadeIn>
         </div>
-
-        <FadeIn delay={0.16}>
-          <div className="bg-brand-black/92 border border-brand-gold/30 rounded-[14px] p-7 md:p-8">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold mb-4">
-              <AlertTriangle className="w-4 h-4 text-brand-gold shrink-0" />
-              <span>{risksTitle}</span>
-            </div>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-sm text-brand-ivory/85 leading-relaxed">
-              {risks.map((risk) => (
-                <li key={risk} className="flex gap-2.5">
-                  <span className="text-brand-gold font-bold shrink-0">·</span>
-                  <span>{risk}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </FadeIn>
       </div>
     </section>
   );

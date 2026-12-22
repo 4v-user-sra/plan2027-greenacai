@@ -229,7 +229,7 @@ export const learningsSectionData = {
       variant: "avoid",
       tag: "EVITAR · FUNIL / CONVERSÃO",
       title: "Carrinho abandonado no cardápio",
-      text: "2.369 visitas → 194 carrinhos (8%) → 89 checkouts → 34 pedidos. Em novembro, a adição ao carrinho ficou em 20% contra a meta de 50%. Anúncio sem preço gerou clique curioso; anúncio antigo de hambúrguer ficou no ar (10/11).",
+      text: "2.369 visitas → 194 carrinhos (8%) → 89 checkouts → 34 pedidos. Em novembro, a adição ao carrinho ficou em 20% contra a meta de 50%. Anúncio sem preço gerou clique curioso.",
       newRule: "copos prontos e combos com preço fechado, revisão mensal dos meios de pagamento e checagem semanal de anúncios ativos (nada fora do cardápio)."
     }
   ] as LearningCardItem[]
@@ -300,7 +300,7 @@ export const goals2027Data = {
       {
         stage: "Histórico · Q4/2026",
         period: "out–dez/26",
-        budget: "R$ 665–925/mês",
+        budget: "R$ 700–1.000/mês",
         leadsRange: "2–5 pedidos/mês",
         cplTarget: "CPA R$ 192 (nov) → R$ 38 (dez)",
         qualification: "Pausa de conversão, cardápio enxugado e nova campanha de cardápio",
@@ -501,7 +501,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
         fields: [
           {
             label: "OBJETIVO / ESCALA",
-            value: "Subir de R$ 1.000 para R$ 2.000–2.500/mês se o CPA rastreado do Q1 ficar ≤ R$ 40 e a adição ao carrinho estiver subindo rumo aos 50%."
+            value: "Subir de R$ 1.000 para R$ 2.000–2.500/mês se o CPA rastreado do Q1 ficar ≤ R$ 20 e a adição ao carrinho estiver subindo rumo aos 50%."
           },
           { label: "CANAL", value: "Meta nas frentes de menor CPA (vídeos reais + copos prontos)." },
           { label: "PROJEÇÃO", value: "Calibrada por CPA, taxa de carrinho e ticket apurados no período anterior." }
@@ -592,7 +592,7 @@ export const deliveriesTableData = {
     {
       when: "Janeiro · até 08/01",
       what: "Verão Green e Volta pro Green no ar; copos prontos e lançamentos com foto real no Saipos.",
-      who: "V4 (Manu, Giovanna) + Kaiky"
+      who: "V4 (Manu, Giovanna) + Viviane (aprovação)"
     },
     {
       when: "Janeiro · até 15/01",
@@ -611,7 +611,7 @@ export const deliveriesTableData = {
     },
     {
       when: "Fevereiro · 01/02",
-      what: "Lançamento de Carnaval no Igapó e da campanha de Foz do Iguaçu.",
+      what: "Lançamento de Carnaval no Igapó.",
       who: "V4 + Viviane (aprovação)"
     },
     {

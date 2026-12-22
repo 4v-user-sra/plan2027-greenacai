@@ -39,7 +39,7 @@ export function Objectives() {
           <div className="bg-brand-black/92 border border-brand-gold/40 rounded-[16px] p-8 md:p-10">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-brand-gold mb-4">
               <Target className="w-4 h-4 text-brand-gold shrink-0" />
-              <span>Metas de Negócio · Até Junho/2027</span>
+              <span>Metas de Negócio · Até Março/2027</span>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
